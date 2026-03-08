@@ -1,0 +1,293 @@
+{
+  "heading": "G6_LCM by division method",
+  "topics": [
+    {
+      "heading": "LCM by division method",
+      "questions": [
+ {
+  "questionNo": 1,
+  "question": [
+    "Riya is trying to find the LCM of 16 and 24. <br>Complete the following:"
+  ],
+  "type": "lcm-division",
+  "numbers": [],
+  "steps": [
+    { "divisor": "_", "values": ["16", "24"] },
+    { "divisor": "_", "values": ["_", "_"] },
+    { "divisor": "_", "values": ["_", "_"] },
+    { "divisor": null, "values": ["_", "_"] }
+  ],
+  "lcm": "_",
+  "answer": ["2", "2", "8", "12", "2","4","6","2","3","48"]
+},
+{
+  "questionNo": 2,
+  "question": [
+    "Neha is trying to find the LCM of 20 and 28. <br>Complete the following:"
+  ],
+  "type": "lcm-division",
+  "numbers": [],
+  "steps": [
+    { "divisor": "_", "values": ["20", "28"] },
+    { "divisor": "_", "values": ["_", "_"] },
+    { "divisor": null, "values": ["_", "_"] }
+  ],
+  "lcm": "_",
+  "answer": ["2", "2", "10", "14", "5","7","140"]
+},
+  {
+  "questionNo": 3,
+  "question": [
+    "Paul is trying to find the LCM of 18 and 30. <br>Complete the following:"
+  ],
+  "type": "lcm-division",
+ "numbers": [],
+  "steps": [
+    { "divisor": "_", "values": ["18", "30"] },
+    { "divisor": "_", "values": ["_", "_"] },
+    { "divisor": null, "values": ["_", "_"] }
+  ],
+  "lcm": "_",
+  "answer": ["2", "3", "9", "15", "3","5","90"]
+},
+  {
+  "questionNo": 4,
+  "question": [
+    "Ania is trying to find the LCM of 8, 12 and 16. <br>Complete the following:"
+  ],
+  "type": "lcm-division",
+  "numbers": [],
+  "steps": [
+    { "divisor": 2, "values": ["16", "24","16"] },
+    { "divisor": 2, "values": ["_", "6","_"] },
+    { "divisor": 2, "values": ["2", "_","4"] },
+    { "divisor": null, "values": ["1", "_","2"] }
+  ],
+  "lcm": "_",
+  "answer": ["4", "8", "3", "3", "48"]
+},
+  {
+  "questionNo": 5,
+  "question": [
+    "Meera is trying to find the LCM of 15, 20 and 30. <br>Complete the following:"
+  ],
+  "type": "lcm-division",
+  "numbers": [],
+  "steps": [
+    { "divisor": 2, "values": ["15", "20" ,"30"] },
+    { "divisor": 5, "values": ["_","10", "_"] },
+    { "divisor": 3, "values": ["3", "_","3"] },
+    { "divisor": null, "values": ["1", "_","1"] }
+  ],
+  "lcm": "_",
+  "answer": ["15", "15", "2", "2", "60"]
+},
+  {
+  "questionNo": 6,
+  "question": [
+    "Kavya is trying to find the LCM of 12, 18and 24. <br>Complete the following:"
+  ],
+  "type": "lcm-division",
+  "numbers": [],
+  "steps": [
+    { "divisor": 2, "values": ["12", "18" ,"24"] },
+    { "divisor": 5, "values": ["6","9", "_"] },
+    { "divisor": 3, "values": ["3", "_","6"] },
+    { "divisor": null, "values": ["_", "_","_"] }
+  ],
+  "lcm": "_",
+  "answer": ["12", "9", "1", "3", "2","72"]
+},
+  {
+  "questionNo": 7,
+  "question": [
+    "A grocer restocks apples every 5 days and bananas every 7 days. If both were restocked today, in how many days will he restock both again on the same day?"
+  ],
+  "options": [
+    { "text": "30" },
+    { "text": "35" },
+    { "text": "25" },
+    { "text": "20" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 8,
+  "question": [
+    "Liam wants to stack toy blocks. One stack is 9 blocks tall, and the other is 6 blocks tall. What is the least number of blocks each stack must have so that both are the same height?"
+  ],
+  "options": [
+    { "text": "72" },
+    { "text": "36" },
+    { "text": "24" },
+    { "text": "18" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 9,
+  "question": [
+    "A train passes Station A every 12 minutes and Station B every 16 minutes. If it passed both just now, when will it pass both again at the same time?"
+  ],
+  "options": [
+    { "text": "After 36 minutes" },
+    { "text": "After 48 minutes" },
+    { "text": "After 60 minutes" },
+    { "text": "After 28 minutes" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 10,
+  "question": [
+    "A gym class happens every 10 days and a swimming class every 15 days. If both happened on the 1st of the month, when will they happen on the same day next?"
+  ],
+  "options": [
+    { "text": "25th" },
+    { "text": "30th" },
+    { "text": "31st" },
+    { "text": "45th" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 11,
+  "question": [
+    "A flashing red light blinks every 15 seconds and a green light every 20 seconds. If they blink together at 6:00 PM, when will they blink together next?"
+  ],
+  "options": [
+    { "text": "20 seconds later" },
+    { "text": "30 seconds later" },
+    { "text": "45 seconds later" },
+    { "text": "60 seconds later" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 12,
+  "question": [
+    "Two traffic lights flash at intervals of 4 seconds and 10 seconds. They just flashed together. In how many seconds will they flash together again?"
+  ],
+  "options": [
+    { "text": "20" },
+    { "text": "30" },
+    { "text": "40" },
+    { "text": "60" }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 13,
+  "question": [
+    "Two bells ring at intervals of 6 seconds and 8 seconds. They just rang together.<br>In how many seconds will they ring together again?"
+  ],
+  "options": [
+    { "text": "12" },
+    { "text": "24" },
+    { "text": "48" },
+    { "text": "16" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 14,
+  "question": [
+    "A gardener waters the plants every 8 days and trims the hedges every 12 days. If both activities are done today, after how many days will they be done together again?"
+  ],
+  "options": [
+    { "text": "16" },
+    { "text": "20" },
+    { "text": "24" },
+    { "text": "48" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 15,
+  "question": [
+    "Two bells ring at intervals of 6 minutes and 15 minutes. They ring together now. After how many minutes will they ring together again?"
+  ],
+  "options": [
+    { "text": "15" },
+    { "text": "30" },
+    { "text": "45" },
+    { "text": "60" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 16,
+  "question": [
+    "A school has a sports period every 5 days and a library period every 7 days. If both happen today, after how many days will both occur on the same day again?"
+  ],
+  "options": [
+    { "text": "20" },
+    { "text": "25" },
+    { "text": "35" },
+    { "text": "70" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 17,
+  "question": [
+    "A shop packs 6 candles in one box and 8 soaps in another box. What is the smallest same number of candles and soaps that can be packed with no leftovers?"
+  ],
+  "options": [
+    { "text": "12" },
+    { "text": "24" },
+    { "text": "36" },
+    { "text": "48" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 18,
+  "question": [
+    "Crayons come in packs of 12, and sketch pens come in packs of 18. What is the least number of each item you must buy to have equal numbers?"
+  ],
+  "options": [
+    { "text": "36" },
+    { "text": "48" },
+    { "text": "72" },
+    { "text": "108" }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 19,
+  "question": [
+    "A music teacher schedules guitar practice every 9 days and piano practice every 12 days. If both are scheduled today, after how many days will they be scheduled together again?"
+  ],
+  "options": [
+    { "text": "18" },
+    { "text": "24" },
+    { "text": "36" },
+    { "text": "48" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 20,
+  "question": [
+    "Boxes can hold 7 balls each, and bags can hold 14 balls each. What is the least number of balls needed so that both boxes and bags can be filled exactly?"
+  ],
+  "options": [
+    { "text": "14" },
+    { "text": "21" },
+    { "text": "28" },
+    { "text": "42" }
+  ],
+  "answer": 0
+}
+
+
+
+]
+
+
+
+
+    }
+  ]
+}

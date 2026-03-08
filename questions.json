@@ -1,0 +1,252 @@
+{
+  "heading": "G8_LCM By Listing Multiples, Prime Factorisation And Division Method",
+  "topics": [
+    {
+      "heading": "LCM By Listing Multiples, Prime Factorisation And Division Method",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Fill in the blanks to find the LCM of 12 and 15.<br>Multiples of 12 are: 12, 24, 36, ______, 60, 72<br>Multiples of 15 are: 15, 30, 45, ______, 75, ______<br>Therefore, the LCM of 12 and 15 is: ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["48","60","90","60"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The smallest number that is divisible by both 18 and 24 is 72."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "The smallest number divisible by both 16 and 25 is 400."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The smallest number divisible by both 21 and 42 is 21."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Sanya is trying to find the smallest number divisible by 8, 15, and 20. What is the correct answer?"
+    ],
+    "options": [
+      { "text": "60" },
+      { "text": "120" },
+      { "text": "240" },
+      { "text": "480" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Rahul wants to find the smallest number divisible by 24 and 90. What should he choose?"
+    ],
+    "options": [
+      { "text": "180" },
+      { "text": "360" },
+      { "text": "720" },
+      { "text": "900" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Nisha is finding the smallest number divisible by 30 and 84. What is the answer?"
+    ],
+    "options": [
+      { "text": "420" },
+      { "text": "420" },
+      { "text": "840" },
+      { "text": "168" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Dev wants the smallest number divisible by 16, 24, and 36. What number should he select?"
+    ],
+    "options": [
+      { "text": "72" },
+      { "text": "144" },
+      { "text": "288" },
+      { "text": "432" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Find the LCM of 24, 40, and 60. Arrange the following steps in the correct order from first to last.<br>(i) 24 = 2³ × 3, 40 = 2³ × 5, 60 = 2² × 3 × 5<br>(ii) LCM = 2³ × 3 × 5 = 8 × 3 × 5 = 120<br>(iii) Resolving the given numbers into the product of prime factors."
+    ],
+    "options": [
+      { "text": "(i), (ii), (iii)" },
+      { "text": "(i), (iii), (ii)" },
+      { "text": "(iii), (i), (ii)" },
+      { "text": "(ii), (iii), (i)" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The prime factorizations of two numbers are:<br>36 = 2 × 2 × 3 × 3 = 2² × 3²<br>20 = 2 × 2 × 5 = 2² × 5<br>Statement:<br>The least common multiple (LCM) of 36 and 20 is<br>2 × 2 × 3 × 3 × 5 = 2² × 3² × 5 = 180"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The prime factorizations of two numbers are:<br>24 = 2 × 2 × 2 × 3 = 2³ × 3<br>18 = 2 × 3 × 3 = 2 × 3²<br>Statement:<br>The LCM of 24 and 18 is<br>2 × 2 × 2 × 3 × 3 = 2³ × 3² = 72"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Anita is trying to find the LCM of 15 and 25. She writes the following steps but leaves them incomplete. Complete the following:"
+    ],
+    "type": "lcm-division",
+    "numbers": [],
+    "steps": [
+    { "divisor": "_", "values": ["15", "25"] },
+    { "divisor": null, "values": ["_", "_"] }
+  ],
+  "lcm": "_",
+  "answer": ["5", "3", "5","75"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Neha is trying to find the LCM of 20 and 28.<br>Complete the following:"
+    ],
+    "type": "lcm-division",
+ "numbers": [],
+  "steps": [
+    { "divisor": "_", "values": ["20", "28"] },
+    { "divisor": "_", "values": ["_", "_"] },
+    { "divisor": null, "values": ["_", "_"] }
+  ],
+  "lcm": "_",
+  "answer": ["2","2", "10", "14", "5","7","140"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Fill in the missing numbers and hence find the LCM of the given numbers."
+    ],
+    "type": "lcm-division",
+ "numbers": [],
+  "steps": [
+    { "divisor": "_", "values": ["15", "35", "45"] },
+    { "divisor": "_", "values": ["3", "_", "_"] },
+    { "divisor": null, "values": ["_", "7", "_"] }
+  ],
+  "lcm": "_",
+  "answer": ["5", "3","7","9","1","3","315"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Statement: The LCM of two twin prime numbers is always their product."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Statement: The LCM of two odd numbers is always an odd number."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Statement: The LCM of 1 and any natural number is the number itself."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Statement: If two numbers have no common prime factors, their LCM is equal to the product of the numbers."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Statement: The LCM of two numbers is always greater than or equal to the greater of the two numbers."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "The LCM of 56 and 57 is ______."
+    ],
+    "options": [
+      { "text": "2192" },
+      { "text": "2249" },
+      { "text": "3192" },
+      { "text": "3360" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
